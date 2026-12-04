@@ -2,6 +2,7 @@ import { Link, NavLink, Outlet } from "react-router-dom";
 import { useAccount } from "../hooks/useAccount";
 import { useLogbook } from "../hooks/useStore";
 import { achievementsFor } from "../lib/collection";
+import { FamilyFooter } from "./FamilyFooter";
 import { MissionBadgeStrip } from "./MissionBadge";
 
 const ops = [
@@ -85,6 +86,7 @@ export function Shell() {
         </Link>
       </aside>
       <Outlet />
+      <FamilyFooter />
     </div>
   );
 }

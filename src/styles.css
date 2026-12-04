@@ -631,6 +631,30 @@ input, select, textarea {
   padding: 0.45rem 0.55rem;
 }
 
+.family-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.family-footer .footer-link {
+  color: var(--green);
+  text-decoration: none;
+}
+.family-footer .footer-link:hover {
+  text-decoration: underline;
+}
+.family-footer .footer-dot {
+  margin: 0 0.35rem;
+  opacity: 0.5;
+}
+
 @media (max-width: 720px) {
   .frame { width: min(980px, calc(100% - 1rem)); margin: 0.6rem auto 2rem; }
   .panel { padding: 1rem 0.8rem 0.9rem; border-radius: 14px; }
